@@ -1,0 +1,2 @@
+# TransactionGate
+Synthetic transaction validation training fixture. Policy: amounts must be strictly positive and strictly below CAD/USD 10,000; only CAD and USD are supported; accepted transaction IDs must be unique. Two boundary defects are intentionally included. Run `python -m unittest -v` and `python audit.py`. Install quality-gate.yml at .github/workflows/quality-gate.yml to enable CI. This is a training example, not production financial software.
